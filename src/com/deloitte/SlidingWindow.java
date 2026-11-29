@@ -18,7 +18,17 @@ public class SlidingWindow {
 
         }
         System.out.println(" maxSum sum "+maxSum);
-
+/*
+1. Find maximum sum of a subarray of size K.
+2. Find minimum sum of a subarray of size K.
+3. Find maximum average of a subarray of size K.
+4. Find first negative number in every window of size K.
+5. Find maximum element in every sliding window.
+6. Find the longest substring without repeating characters (variable-size sliding window).
+Important interview concept: Sliding Window has two major types:
+- Fixed-size window: Window size remains constant (K).
+- Variable-size window: Window expands or shrinks based on a condition.
+ */
 
     }
 }
