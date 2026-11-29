@@ -1,0 +1,4 @@
+Two tables Custoemr and order.  order id forigne and primary keynow help to get the number emplyess got the order on a particuler order date.
+given input 4 digits number remove min and max and sum the remaing two number and do all simialr of all 4 numbers
+// React component can retun mulitpl?
+// in jsp to intercept the the filter what to use dispatcherserver? or controller
