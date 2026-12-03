@@ -6,7 +6,7 @@ import java.util.Map;
 public class LongestString2 {
 
     public static String longestSubstring(String str) {
-
+//abcabcbb
         Map<Character, Integer> map = new HashMap<>();
 
         int left = 0;
@@ -20,6 +20,7 @@ public class LongestString2 {
             // Check if character already exists
             if (map.containsKey(ch) && map.get(ch) >= left) {
                 left = map.get(ch) + 1;
+                System.out.println(left);
             }
 
             // Store latest character index
